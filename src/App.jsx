@@ -4,6 +4,8 @@ import Hero from "./components/Hero";
 import FeatureGrid from "./components/FeatureGrid";
 import NewsSection from "./components/NewsSection";
 import AboutSection from "./components/AboutSection";
+import VisitSection from "./components/VisitSection";
+import Footer from "./components/Footer";
 
 export default function App() {
 	const heroRef = useRef(null);
@@ -27,9 +29,11 @@ export default function App() {
 		<div className="bg-neutral-950 text-white">
 			<Navbar isHeroVisible={isHeroVisible} />
 			<Hero heroRef={heroRef} />
+			<AboutSection />
 			<FeatureGrid />
 			<NewsSection />
-			<AboutSection />
+			<VisitSection />
+			<Footer />
 		</div>
 	);
 }

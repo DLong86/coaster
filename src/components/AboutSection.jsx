@@ -2,14 +2,16 @@ import aboutImage from "../assets/about3.jpg";
 
 export default function AboutSection() {
 	return (
-		<section className="bg-[#f6f3ee] py-24">
+		<section className="bg-[#f6f3ee] py-12 lg:py-18 ">
 			<div className="mx-auto max-w-7xl px-6">
-				<div className="grid gap-16 lg:grid-cols-2">
-					<div className="text-zinc-900 max-w-xl space-y-6">
-						<h2 className="mb-6 text-4xl font-light uppercase tracking-[0.25em]">
-							About us
+				<div className="text-center">
+					<div className="text-zinc-900 max-w-5xl mx-auto text-center space-y-8">
+						<h2 className="text-4xl font-light uppercase tracking-[0.25em]">
+							Welcome to Coaster
 						</h2>
-						<h3>Craft Beer. Great Food. Good Company.</h3>
+						<h3 className="text-xl uppercase tracking-[0.25em]">
+							Craft Beer. Great Food. Good Company.
+						</h3>
 						<div className="space-y-6">
 							<p>
 								Across our two locations in Shimokitazawa and Aobadai, we've
@@ -22,24 +24,22 @@ export default function AboutSection() {
 								craft beers from around the world alongside fresh, local
 								releases from our own Kaigan Brewery in Chiba. The kitchen is
 								every bit as important as the beer. From handcrafted burgers to
-								seasonal dishes made for sharing, every plate is prepared with
-								the same care as every pint we serve.
-							</p>
-							<p>
-								Whether you're joining us for your favourite beer, trying
-								something completely new, or settling in for a long evening with
-								friends, we hope you'll feel right at home.
+								seasonal dishes made for sharing.
 							</p>
 						</div>
+						<button className="uppercase py-2 md:py-0 md:mt-4 tracking-[0.2em] text-md font-medium transition-all duration-300 hover:text-amber-400 cursor-pointer">
+							<span>Our story </span>
+							<span aria-hidden="true">→</span>
+						</button>
 					</div>
 
-					<div className="">
+					{/* <div className="">
 						<img
 							src={aboutImage}
 							alt="Interior of Coaster Craft Beer & Kitchen"
 							className="h-full w-full object-cover"
 						/>
-					</div>
+					</div> */}
 				</div>
 			</div>
 		</section>

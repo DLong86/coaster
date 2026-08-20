@@ -27,9 +27,9 @@ const news = [
 
 export default function NewsSection() {
 	return (
-		<section className="mx-auto px-8 py-24 pb-8 bg-[#1f1f1f]">
-			<div className="mb-16 max-w-7xl mx-auto">
-				<h2 className="mb-20 text-4xl font-light text-center uppercase tracking-[0.25em] text-stone-100">
+		<section className="mx-auto px-8 md:py-20 pb-20 bg-[#1f1f1f]">
+			<div className="max-w-7xl mx-auto">
+				<h2 className="py-20 md:pb-20 md:pt-0 text-4xl font-light text-center uppercase tracking-[0.25em] text-stone-100">
 					Latest
 				</h2>
 

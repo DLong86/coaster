@@ -20,7 +20,7 @@ export default function NewsCard({ image, title, category, date, featured }) {
 				</p>
 
 				<h3
-					className={`font-light uppercase leading-tight text-white transition-transform duration-500 group-hover:-translate-y-0.5 ${headingSize}`}
+					className={`font-light uppercase leading-tight text-white transition-transform duration-500 group-hover:-translate-y-1 ${headingSize}`}
 				>
 					{title}
 				</h3>

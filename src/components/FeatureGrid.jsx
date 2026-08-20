@@ -21,11 +21,11 @@ const features = [
 
 export default function FeatureGrid() {
 	return (
-		<section className="bg-[#f6f3ee] py-24">
+		<section className="bg-[#f6f3ee] pb-24">
 			<div className="mx-auto max-w-7xl px-8">
-				<h2 className="mb-20 text-center text-zinc-900 text-4xl font-light uppercase tracking-[#0.25em]">
+				{/* <h2 className="mb-12 md:mb-20 text-center text-zinc-900 text-4xl font-light uppercase tracking-[#0.25em]">
 					Explore Coaster
-				</h2>
+				</h2> */}
 
 				<div className="grid gap-8 md:grid-cols-2">
 					{features.map((feature) => (
